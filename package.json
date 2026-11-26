@@ -1,0 +1,19 @@
+{
+  "name": "optiprime-sistema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OptiPrime — sistema interno (balcão, caixa, estoque, financeiro) e site de pedidos dos clientes",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/main.js",
+    "setup": "node --disable-warning=ExperimentalWarning scripts/setup.js",
+    "reset-senha": "node --disable-warning=ExperimentalWarning scripts/reset-senha.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js",
+    "estoque-teste": "node --disable-warning=ExperimentalWarning scripts/estoque-teste.js",
+    "start:demo": "node --disable-warning=ExperimentalWarning server/main.js --demo",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  }
+}
